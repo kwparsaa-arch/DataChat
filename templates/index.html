@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="KW Parsa">
+    <title>DataChat</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <header class="sidebar-header">
+            <div class="brand">
+                <div class="brand-icon">S</div>
+                <div>
+                    <h2>DataChat</h2>
+                    <span id="brandSub">شاد، روبیکا و بله</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="menu-button about-button" id="aboutButton"
+                        type="button" title="درباره سازنده"
+                        aria-label="درباره سازنده">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none"
+                         stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round"
+                         aria-hidden="true">
+                        <circle cx="12" cy="12" r="9.5"></circle>
+                        <circle cx="12" cy="9.5" r="3.2"></circle>
+                        <path d="M5.8 18.4c1.5-2.6 3.8-3.9 6.2-3.9s4.7 1.3 6.2 3.9"></path>
+                    </svg>
+                </button>
+                <button class="menu-button" id="accountsToggle" type="button"
+                        title="حساب‌ها">☰</button>
+            </div>
+        </header>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input id="searchInput" type="text"
+                   placeholder="جستجو در گفتگوها...">
+        </div>
+
+        <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="chats" role="tab">گفتگوها</button>
+            <button class="tab" data-tab="contacts" role="tab">مخاطبین</button>
+        </div>
+
+        <div class="chat-filters" id="chatFilters">
+            <button type="button" class="active" data-filter="">همه</button>
+            <button type="button" data-filter="User,Bot">خصوصی</button>
+            <button type="button" data-filter="Group">گروه‌ها</button>
+            <button type="button" data-filter="Channel">کانال‌ها</button>
+        </div>
+
+        <div class="chat-heading">
+            <span id="listTitle">همه‌ی گفتگوها</span>
+            <span id="chatCount">در حال دریافت...</span>
+        </div>
+
+        <div class="contacts-tools" id="chatsTools">
+            <button type="button" id="exportChats">⬇ خروجی HTML از گفتگوها</button>
+        </div>
+
+        <div class="contacts-tools" id="contactsTools" hidden>
+            <button type="button" id="exportContacts">⬇ خروجی اکسل</button>
+            <label><input type="checkbox" id="exportWithPhone"> با شماره تلفن</label>
+        </div>
+
+        <div id="chatList" class="chat-list">
+            <div class="loading">در حال دریافت گفتگوها...</div>
+        </div>
+
+        <div class="sidebar-footer" id="accountsFooter" title="حساب‌ها">
+            <span class="online-dot"></span>
+            <span id="accountLabel">در حال اتصال...</span>
+            <span class="footer-switch">جابجایی حساب ⇄</span>
+        </div>
+    </aside>
+
+    <main class="conversation">
+        <div class="welcome" id="welcome">
+            <div class="welcome-icon">S</div>
+            <h2>به DataChat خوش آمدی</h2>
+            <p>برای شروع، یکی از گفتگوها را انتخاب کن.</p>
+            <span class="connection-status" id="connectionStatus">در حال اتصال...</span>
+            <span class="credit">ساخته شده توسط KW Parsa</span>
+        </div>
+    </main>
+
+</div>
+
+<script src="/static/js/app.js"></script>
+</body>
+</html>

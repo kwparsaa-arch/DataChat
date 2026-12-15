@@ -1,0 +1,27 @@
+# ⚠️ نشست‌ها و لیست حساب‌ها معادل خودِ حساب‌اند؛ هرگز کامیت نشوند
+sessions/
+accounts.json
+accounts.tmp
+*.maxrubika
+*.maxrubika-journal
+*.maxrubika-wal
+*.maxrubika-shm
+mySession*
+*.bale
+.balelink/
+
+# پایتون
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# سیستم‌عامل و ویرایشگر
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# خروجی‌ها
+*.xlsx

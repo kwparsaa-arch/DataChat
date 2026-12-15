@@ -1,0 +1,5 @@
+flask
+openpyxl
+maxrubika
+pycryptodome
+balelink
