@@ -8,13 +8,13 @@
 
 > ⚠️ **این پروژه رسمی نیست** و ربطی به شاد، روبیکا یا بله ندارد. هر سه از APIهای غیررسمی استفاده می‌کنند؛ استفاده از آن‌ها ممکن است خلاف شرایط سرویس باشد و **ریسک محدود یا مسدود شدن حساب** دارد. با حسابی که برایت مهم است، با مسئولیت خودت استفاده کن.
 ##screenshots
-> ### 1. Dashboard
+> ### 1. Login
 ![DataChat Dashboard](pic1.png)
 
 ### 2. Chat Interface
 ![Chat Interface](pic2.png)
 
-### 3. Chat Export
+### 3. Contacts Export
 ![Chat Export](pic3.png)
 ## امکانات
 
